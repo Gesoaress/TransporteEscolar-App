@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <group android:checkableBehavior="single">
+
+        <item
+            android:id="@+id/nav_alunos"
+            android:title="Alunos"
+            android:icon="@android:drawable/ic_menu_myplaces" />
+
+        <item
+            android:id="@+id/nav_responsaveis"
+            android:title="Responsáveis"
+            android:icon="@android:drawable/ic_menu_call" />
+
+        <item
+            android:id="@+id/nav_turmas"
+            android:title="Turmas"
+            android:icon="@android:drawable/ic_menu_agenda" />
+
+        <item
+            android:id="@+id/nav_escolas"
+            android:title="Escolas"
+            android:icon="@android:drawable/ic_menu_mapmode" />
+
+        <item
+            android:id="@+id/nav_condutores"
+            android:title="Condutores"
+            android:icon="@android:drawable/ic_menu_compass" />
+
+        <!-- 🚐 Novo item para Rotas -->
+        <item
+            android:id="@+id/nav_rotas"
+            android:title="Rotas"
+            android:icon="@android:drawable/ic_menu_directions" />
+
+        <item
+            android:id="@+id/nav_embarque"
+            android:title="Embarque / Desembarque"
+            android:icon="@android:drawable/ic_menu_directions" />
+
+        <item
+            android:id="@+id/nav_integrantes"
+            android:title="Integrantes"
+            android:icon="@android:drawable/ic_menu_info_details" />
+
+
+
+
+    </group>
+
+    <item
+        android:id="@+id/nav_logout"
+        android:title="Sair"
+        android:icon="@android:drawable/ic_lock_power_off" />
+
+</menu>

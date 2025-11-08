@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:orientation="vertical"
+    android:padding="24dp"
+    android:gravity="center"
+    android:layout_width="match_parent"
+    android:background="#0D1B2A"
+    android:layout_height="match_parent">
+
+    <ImageView
+        android:id="@+id/imgLogoLogin"
+        android:layout_width="180dp"
+        android:layout_height="180dp"
+        android:src="@mipmap/ic_launcher_foreground"
+        android:contentDescription="Logo transporte"
+        android:layout_gravity="center"
+        android:layout_marginBottom="32dp" />
+
+    <EditText
+        android:id="@+id/edtUsuario"
+        android:hint="Usuário"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:textColor="@android:color/white"
+        android:textColorHint="#B0BEC5"
+        android:backgroundTint="#FFFFFF" />
+
+
+    <EditText
+        android:id="@+id/edtSenha"
+        android:hint="Senha"
+        android:inputType="textPassword"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="8dp"
+        android:textColor="@android:color/white"
+        android:textColorHint="#B0BEC5"
+        android:backgroundTint="#FFFFFF" />
+
+
+    <Button
+        android:id="@+id/btnLogin"
+        android:text="Entrar"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="16dp"
+        android:backgroundTint="#FFD700"
+        android:textColor="#0D1B2A"
+        android:textStyle="bold"
+        android:padding="10dp"
+        android:elevation="4dp" />
+
+
+
+    <TextView
+        android:id="@+id/txtCriarConta"
+        android:text="Criar conta"
+        android:textColor="#B0BEC5"
+        android:layout_marginTop="16dp"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content" />
+</LinearLayout>
